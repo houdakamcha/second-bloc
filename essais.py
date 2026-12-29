@@ -3,7 +3,7 @@ if nombre % 2 == 0:
     print("le nombre est pair")
 else:
     print("le nombre est impair")    
-note=13
+note=int(input(" saisir un note :"))
 if note >=0 and note >=20:
     if note >=10:
         print("la note est superieur a 10")
